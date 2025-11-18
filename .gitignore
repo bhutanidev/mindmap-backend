@@ -1,0 +1,88 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.env
+.venv/
+env/
+venv/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Distribution / packaging
+build/
+dist/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+htmlcov/
+
+# -------------------------
+# FastAPI / Uvicorn
+# -------------------------
+# Uvicorn / Gunicorn logs
+*.log
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------------------------
+# Environment variables
+# -------------------------
+*.env
+.env.*
+*.ini
+
+# -------------------------
+# MyPy / Type Checking
+# -------------------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# -------------------------
+# PyCharm
+# -------------------------
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# -------------------------
+# Docker
+# -------------------------
+docker-compose.override.yml
+docker-data/
+**/Dockerfile*
+
+# -------------------------
+# Poetry
+# -------------------------
+poetry.lock
+
+# -------------------------
+# Misc
+# -------------------------
+*.DS_Store
+Th
